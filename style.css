@@ -7,7 +7,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;counter-reset:sec}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;counter-reset:sec;overflow-x:clip}
 a{color:var(--accent)}
 
 /* top bar */
@@ -20,6 +20,9 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 
 /* hero */
 .hero{padding:120px 0 96px;border-top:0}
+/* full-width divider between hero and the rest */
+#projects{position:relative;border-top:0}
+#projects::before{content:"";position:absolute;top:0;left:50%;width:100vw;margin-left:-50vw;height:1px;background:var(--muted)}
 .eyebrow{margin:0 0 28px;color:var(--accent);font:300 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase}
 .eyebrow::before{content:"";display:inline-block;width:28px;height:1px;background:var(--accent);vertical-align:middle;margin-right:14px}
 h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.98;font-weight:300;letter-spacing:-.035em;margin:0 0 32px}
