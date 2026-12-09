@@ -32,7 +32,6 @@ h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.98;font-weight:300;letter-spac
 
 /* section headings: numbered mono labels */
 h2{counter-increment:sec;margin:0 0 40px;font:300 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-h2::before{content:"0" counter(sec) " / ";color:var(--accent)}
 
 /* cards: flat, ruled, no radius */
 .card{background:var(--card);border:1px solid var(--line);border-radius:0;padding:32px;margin-bottom:-1px;transition:border-color .15s}
