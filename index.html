@@ -23,6 +23,7 @@
 
 <main>
   <section class="hero">
+    <video class="hero-video" src="hero.mp4" poster="hero-poster.jpg" muted playsinline autoplay loop preload="auto" aria-hidden="true"></video>
     <h1>About Me</h1>
     <p class="lead">Mathematics and Computer Science student at Rowan University, aiming for quantitative research at systematic funds. I build statistical tools and full-stack apps.</p>
     <div class="actions">
@@ -96,6 +97,8 @@
 <script>
 const t=document.querySelector('.to-top');
 addEventListener('scroll',()=>t.classList.toggle('show',scrollY>400),{passive:true});
+// respect reduced-motion: show the still poster instead of playing the video
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){const v=document.querySelector('.hero-video');v.pause();v.removeAttribute('autoplay')}
 // smooth-scroll to sections without adding #hash to the URL
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
