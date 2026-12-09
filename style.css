@@ -27,7 +27,7 @@ h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.98;font-weight:300;letter-spac
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:44px}
 .btn{padding:14px 22px;border:1px solid var(--line);border-radius:0;text-decoration:none;color:var(--fg);font:300 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;transition:background .15s,border-color .15s,color .15s}
 .btn:hover{border-color:var(--fg)}
-.btn.primary{background:#8d8d93;border-color:#8d8d93;color:#0a0a0b}
+.btn.primary{background:#b4b4ba;border-color:#b4b4ba;color:#0a0a0b}
 .btn.primary:hover{background:var(--accent);border-color:var(--accent)}
 
 /* section headings: numbered mono labels */
