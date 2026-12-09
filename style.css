@@ -22,7 +22,7 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .hero{padding:120px 0 96px;border-top:0;background:var(--hero-bg);box-shadow:0 0 0 100vmax var(--hero-bg);clip-path:inset(0 -100vmax)}
 /* full-width divider between hero and the rest */
 #projects{position:relative;border-top:0}
-#projects::before{content:"";position:absolute;top:0;left:50%;width:100vw;margin-left:-50vw;height:1px;background:var(--muted)}
+#projects::before{content:"";position:absolute;top:0;left:50%;width:100vw;margin-left:-50vw;height:.5px;background:var(--muted)}
 .eyebrow{margin:0 0 28px;color:var(--accent);font:300 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase}
 .eyebrow::before{content:"";display:inline-block;width:28px;height:1px;background:var(--accent);vertical-align:middle;margin-right:14px}
 h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.98;font-weight:300;letter-spacing:-.035em;margin:0 0 32px}
