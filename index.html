@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uzoma Nwaokoro</title>
+<meta name="description" content="Uzoma Nwaokoro: CS and Math student at Rowan University building full-stack and real-time apps.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">Uzoma Nwaokoro</a>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Newark, NJ</p>
+    <h1>Hi, I'm Uzoma.</h1>
+    <p class="lead">I'm studying Computer Science and Mathematics at Rowan University. I build real-time, full-stack apps and care about shipping things that work end to end.</p>
+    <div class="actions">
+      <a class="btn primary" href="Uzoma_Nwaokoro_Resume.pdf">Download résumé</a>
+      <a class="btn" href="https://github.com/uz0000">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/uzoma-nwaokoro">LinkedIn</a>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="card">
+      <div class="card-head"><h3>Messages</h3><span>Independent Project · 2026</span></div>
+      <p class="sub">Real-time chat app</p>
+      <ul>
+        <li>Built a real-time one-on-one chat app: React/Vite frontend, Express/Socket.IO backend, MongoDB for storage.</li>
+        <li>Synced Clerk authentication into MongoDB through webhooks firing on user creation, update, and deletion.</li>
+        <li>Added image and video attachments up to 25MB via ImageKit and an online-presence indicator over the Socket.IO connection.</li>
+        <li>Shipped as a single Docker image, with Express serving the built frontend and the API from one process.</li>
+      </ul>
+      <div class="tags"><span>React</span><span>Vite</span><span>Express</span><span>Socket.IO</span><span>MongoDB</span><span>Docker</span></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>Fineprint</h3><span>SpacetimeDB Hackathon · 2026</span></div>
+      <p class="sub">Compliance-ops dashboard</p>
+      <ul>
+        <li>Built the team's Next.js dashboard against a live SpacetimeDB backend: buildings ranked by projected 2030 carbon-fine exposure, per-building fine timelines, and task, agent, and activity views reading straight off table subscriptions.</li>
+        <li>Traced a bug where the dashboard held a live database connection but rendered no rows to a missing table subscription, and fixed it.</li>
+        <li>Added a reviewer agent that watches tasks awaiting review and calls approve or reject through an LLM.</li>
+      </ul>
+      <div class="tags"><span>Next.js</span><span>SpacetimeDB</span><span>TypeScript</span><span>LLM agents</span></div>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <article class="card">
+      <div class="card-head"><h3>DevOps Intern</h3><span>May – August 2026</span></div>
+      <p class="sub">NJSecure.org · Remote</p>
+      <ul>
+        <li>Tested a bank-monitoring security platform and verified releases before sign-off, documenting reproduction steps and findings for engineering leads.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <article class="card">
+      <div class="card-head"><h3>Rowan University</h3><span>Glassboro, NJ</span></div>
+      <p class="sub">B.S. Computer Science and B.S. Mathematics</p>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <h3>Languages</h3>
+      <div class="tags"><span>Python</span><span>SQL</span><span>TypeScript</span><span>JavaScript</span></div>
+      <h3>Tools</h3>
+      <div class="tags"><span>numpy</span><span>pandas</span><span>scipy</span><span>scikit-learn</span><span>pytest</span><span>FastAPI</span><span>Git</span><span>Docker</span><span>React</span><span>Next.js</span><span>Express</span><span>MongoDB</span><span>Socket.IO</span><span>SpacetimeDB</span><span>Claude Code</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>The best way to reach me is email: <a href="mailto:nwaokoro18@gmail.com">nwaokoro18@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer>© <span id="y"></span> Uzoma Nwaokoro</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
